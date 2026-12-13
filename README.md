@@ -1,46 +1,13 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Vesperloom&fontSize=72&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Builder%20of%20AI%20tools%2C%20SEO%20systems%20%26%20web%20products&descAlignY=58&descSize=20" width="100%" />
-
-<a href="https://github.com/Vesperloom">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=2600&pause=900&color=00E6BE&center=true&vCenter=true&width=760&lines=I+build+AI+agents+that+ship+real+work.;SEO+systems+%7C+WordPress+%7C+International+growth;Persian-first.+Built+for+the+whole+world.;One+skill.+Every+platform.+Every+market." alt="Typing SVG" />
-</a>
+<img src="assets/header.png" width="100%" alt="Vesperloom — Builder of AI tools, SEO systems and web products" />
 
 <p>
   <a href="https://github.com/Vesperloom/skj-seo-skill"><img src="https://img.shields.io/github/stars/Vesperloom/skj-seo-skill?style=for-the-badge&logo=github&label=SKJ%20SEO%20Skill&color=8A2BE2" /></a>
   <a href="https://github.com/Vesperloom?tab=followers"><img src="https://img.shields.io/github/followers/Vesperloom?style=for-the-badge&logo=github&color=00b894" /></a>
   <a href="https://onlinegpt.ir"><img src="https://img.shields.io/badge/Live-onlinegpt.ir-ff6b35?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
 </p>
-
 </div>
-
----
-
-## 🔥 Featured Project
-
-<div align="center">
-
-<a href="https://github.com/Vesperloom/skj-seo-skill">
-  <img src="https://raw.githubusercontent.com/Vesperloom/skj-seo-skill/main/assets/banner.png" width="100%" alt="SKJ SEO Skill" />
-</a>
-
-### [SKJ SEO Skill](https://github.com/Vesperloom/skj-seo-skill) — the elite SEO operating system for AI agents
-
-**One skill. Every platform. Every language. Every market.**
-
-Technical audits · keyword research · SERP analysis · content clusters · schema ·
-Core Web Vitals · E-E-A-T · WordPress/WooCommerce · Shopify · Next.js ·
-international/hreflang · GEO for AI Search · free zero-dependency auditor
-
-```bash
-npx skills add Vesperloom/skj-seo-skill
-```
-
-⭐ **Star it if it helps you rank.**
-
-</div>
-
----
 
 ## 🚀 What I Build
 
@@ -76,13 +43,10 @@ npx skills add Vesperloom/skj-seo-skill
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Vesperloom&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="170" alt="GitHub stats" />
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Vesperloom&theme=tokyonight&hide_border=true" height="170" alt="GitHub streak" />
+<img src="https://github-readme-stats.vercel.app/api?username=Vesperloom&show_icons=true&theme=dark&hide_border=true&count_private=true" height="170" alt="GitHub stats" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Vesperloom&theme=dark&hide_border=true" height="170" alt="GitHub streak" />
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vesperloom&layout=compact&theme=tokyonight&hide_border=true" height="170" alt="Top languages" />
-<img src="https://github-profile-trophy.vercel.app/?username=Vesperloom&theme=tokyonight&no-frame=true&row=2&column=4" height="170" alt="GitHub trophies" />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Vesperloom&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution activity graph" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vesperloom&layout=compact&theme=dark&hide_border=true" height="170" alt="Top languages" />
 
 </div>
 
@@ -100,6 +64,5 @@ npx skills add Vesperloom/skj-seo-skill
 
 ### 💡 *"Most prompts give you tips. I build systems that ship results."*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=140&section=footer" width="100%" />
 
 </div>
